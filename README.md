@@ -30,8 +30,8 @@ An intelligent tool that transforms long YouTube videos into clear, structured, 
 
 1. **Clone the repository**:
 ```bash
-   git clone https://github.com/vimal-velash/ai-youtube-summarizer.git
-   cd ai-youtube-summarizer
+git clone https://github.com/vimal-velash/ai-youtube-summarizer.git
+cd ai-youtube-summarizer
 
 ```
 
@@ -73,4 +73,5 @@ streamlit run app.py
 
 * **Subtitles Required**: This tool relies on the presence of subtitles (captions). If a video has captions disabled or is very new (processing), the tool will not be able to generate a summary.
 * **Token Limits**: The current implementation sends up to the first 35,000 characters of a transcript to fit within model context windows.
+
 
